@@ -39,7 +39,7 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
     "ajv": "^8.20.0",
-    "typebox": "^1.4.7"
+    "typebox": "^1.4.8"
   },
   "peerDependencies": {
     "openclaw": ">=2026.5.17"
